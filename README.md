@@ -125,20 +125,6 @@ make demos              # corre ambos demos y genera videos en demos/videos
 - Wrappers y discretización de delta para FetchReach (`src/envs/robotics_wrappers.py`, `src/envs/discretizer.py`).
 - Entrenamiento/evaluación para FetchReach y LunarLander (carpetas respectivas).
 
----
-
-## 📤 Publicar en GitHub
-1. Crea el repositorio en GitHub (vacío).
-2. En tu máquina:
-```bash
-git init
-git remote add origin <URL-DEL-REPO>
-git add .
-git commit -m "Initial commit: RL Gym Experiments (LunarLander & FetchReach)"
-git branch -M main
-git push -u origin main
-```
-3. Sube los **videos** como *release assets* o mantenlos ignorados por Git (ya están en `.gitignore`).
 
 ---
 
