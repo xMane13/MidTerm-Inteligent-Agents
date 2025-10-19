@@ -1,0 +1,19 @@
+# Core
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.13
+pandas>=2.0
+
+# Gymnasium + environments
+gymnasium>=0.29
+gymnasium[box2d]>=0.29
+gymnasium-robotics>=1.3.1
+mujoco>=3.1.5
+
+# Video
+imageio>=2.34
+imageio-ffmpeg>=0.5.1
+moviepy>=1.0.3
+
+# Optional tooling
+tqdm>=4.66
