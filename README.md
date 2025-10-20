@@ -1,10 +1,3 @@
-# RL Gym Experiments (LunarLander & FetchReach)
-
-Repo estructurado para tus experimentos de *Reinforcement Learning* con **Gymnasium**:
-- **LunarLander-v3**: Q-learning tabular estable (TD) y Monte Carlo First-Visit.
-- **FetchReach-v4** (Robotics): Q-learning tabular con wrappers y discretización sencilla.
-
-Incluye **demos**, **videos**, y **tutoriales paso a paso**.
 
 ---
 
